@@ -1,0 +1,5 @@
+.usage.json
+.usage.json.lock
+.curator_state
+.curator_backups/
+.bundled_manifest
